@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
@@ -216,4 +217,21 @@
 /* Blob shape used for illustration backdrop */
 @utility blob {
   border-radius: 62% 38% 55% 45% / 45% 55% 45% 55%;
+=======
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  min-height: 100vh;
+  min-width: 320px;
+  background: #d7f0d7;
+  color: #1b5e20;
+>>>>>>> echoquest/main
 }
